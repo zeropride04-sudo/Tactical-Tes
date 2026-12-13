@@ -1,0 +1,9 @@
+{
+  "appId": "com.pitchlab.tactics",
+  "appName": "PitchLab",
+  "webDir": "www",
+  "backgroundColor": "#060908",
+  "android": {
+    "backgroundColor": "#060908"
+  }
+}

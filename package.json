@@ -1,0 +1,26 @@
+{
+  "name": "pitchlab-tactics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PitchLab — simulasi taktik sepak bola (Android via Capacitor)",
+  "scripts": {
+    "build:web": "node scripts/build-web.js",
+    "icons": "npx capacitor-assets generate --android --assetPath resources",
+    "android:add": "npx cap add android",
+    "android:sync": "npm run build:web && npx cap sync android",
+    "apk": "bash scripts/build-apk.sh"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/filesystem": "^6.0.1",
+    "@capacitor/share": "^6.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.1.2",
+    "@fontsource/jetbrains-mono": "^5.0.20",
+    "@fontsource/manrope": "^5.0.20",
+    "tailwindcss": "^3.4.14"
+  }
+}
